@@ -24,6 +24,10 @@ Open `index.html` in a modern browser. No build step, package manager, server, o
 - Graphics are rendered with Canvas 2D and CSS perspective-style visuals. This is a lightweight 3D-style browser prototype, not a full real-time 3D engine.
 
 
+## AI-assisted build disclosure
+
+The interactive projects in this repository — DON'T FALL, Arcade Lab and Clarity Analytics — are **vibe-coded / AI-assisted builds**. They were shaped through natural-language prompts and iterative direction, with generated code reviewed and checked. This describes the development approach, not a claim that every line was manually authored.
+
 ## Other projects
 
 - **Clarity Analytics:** https://rasdndon.github.io/dont-fall/analytics/ — multi-file Excel/CSV analytics dashboard with smart row-label recovery.

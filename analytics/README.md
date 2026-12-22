@@ -4,6 +4,8 @@
 
 Clarity Analytics is a browser-based spreadsheet analytics workspace for combining multiple Excel and CSV exports into a professional interactive dashboard.
 
+**Build approach:** Vibe-coded / AI-assisted. The application was shaped through natural-language prompts and iterative direction; AI-assisted code generation was part of the process, followed by human review and automated bundle-integrity and JavaScript syntax checks.
+
 ## Capabilities
 - Batch import up to 25 files per analysis: XLSX, XLS and CSV.
 - 40 MB per file, 120 MB per batch; combined analysis capped at 250,000 rows.
