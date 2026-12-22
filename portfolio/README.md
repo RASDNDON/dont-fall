@@ -5,8 +5,8 @@ A responsive personal portfolio for Abhay Gupta, Junior Technical Writer.
 ## Live pages
 - Portfolio: https://rasdndon.github.io/dont-fall/portfolio/
 - Selected case studies: https://rasdndon.github.io/dont-fall/portfolio/case-studies.html
-- PDF résumé: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797934287153-8b0541fd-6f70-44a4-8e55-210baab1f679.pdf
-- Editable résumé (DOCX): https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797934291721-ea917018-a63c-457c-9364-2417bd0d3862.docx
+- PDF résumé: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797941749215-1d1a8e8f-297e-45b2-b212-b324b1ded9b8.pdf
+- Editable résumé (DOCX): https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797941753137-cbb7d179-a53d-4956-bbf5-e67b2f6548e8.docx
 
 ## Sections
 - Introduction and professional positioning
@@ -24,8 +24,8 @@ The site uses career details previously shared by Abhay. It does not publish the
 The site is published from the `portfolio/` directory of the `RASDNDON/dont-fall` repository using GitHub Pages.
 
 ## Certificates
-- Data Science course certificate — Scholiverse Educare Private Limited (Grade B), issued 13 March 2025: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797935749435-f462f2d3-f29b-4cbb-96ad-84552097c5cc.pdf
-- Data Science with AI — Internshala Trainings, 8-week online training (80% final assessment), certified 13 March 2025: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797935754674-3ce0bd49-21e2-41dd-8649-6d97f4a239d0.pdf
+- Data Science course certificate — Scholiverse Educare Private Limited (Grade B), issued 13 March 2025: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797941749215-1d1a8e8f-297e-45b2-b212-b324b1ded9b8.pdf
+- Data Science with AI — Internshala Trainings, 8-week online training (80% final assessment), certified 13 March 2025: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797941749215-1d1a8e8f-297e-45b2-b212-b324b1ded9b8.pdf
 
 ## Arcade Lab
 - Hub: https://rasdndon.github.io/dont-fall/games/
@@ -33,3 +33,9 @@ The site is published from the `portfolio/` directory of the `RASDNDON/dont-fall
 - Traffic Panic: https://rasdndon.github.io/dont-fall/games/traffic-panic/
 - Memory Grid: https://rasdndon.github.io/dont-fall/games/memory-grid/
 - Source: `games/` in the repository.
+
+## Clarity Analytics
+- Live dashboard: https://rasdndon.github.io/dont-fall/analytics/
+- Source and sample data: https://github.com/RASDNDON/dont-fall/tree/main/analytics
+- Features: multi-file Excel/CSV import, automatic column alignment, interactive KPIs/charts, filtering, CSV export and smart row-label recovery.
+- Privacy note: spreadsheet data is processed in the browser. Notes are browser-local; multi-user live collaboration is not included in this static release.
