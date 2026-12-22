@@ -22,3 +22,10 @@ Open `index.html` in a modern browser. No build step, package manager, server, o
 - Best distance is stored locally in the player's browser.
 - Sound effects are synthesized in the browser; the game does not load external audio.
 - Graphics are rendered with Canvas 2D and CSS perspective-style visuals. This is a lightweight 3D-style browser prototype, not a full real-time 3D engine.
+
+
+## Other projects
+
+- **Clarity Analytics:** https://rasdndon.github.io/dont-fall/analytics/ — multi-file Excel/CSV analytics dashboard with smart row-label recovery.
+- **Arcade Lab:** https://rasdndon.github.io/dont-fall/games/ — Stackline, Traffic Panic and Memory Grid.
+- **Personal portfolio:** https://rasdndon.github.io/dont-fall/portfolio/
