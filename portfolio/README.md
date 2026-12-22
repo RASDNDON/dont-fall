@@ -5,8 +5,8 @@ A responsive personal portfolio for Abhay Gupta, Junior Technical Writer.
 ## Live pages
 - Portfolio: https://rasdndon.github.io/dont-fall/portfolio/
 - Selected case studies: https://rasdndon.github.io/dont-fall/portfolio/case-studies.html
-- PDF résumé: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797933801262-9f7c3808-f116-4e50-89b8-7788268abf85.pdf
-- Editable résumé (DOCX): https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797933805292-7e0a7553-aa6c-40fd-8afd-495c885caa43.docx
+- PDF résumé: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797934287153-8b0541fd-6f70-44a4-8e55-210baab1f679.pdf
+- Editable résumé (DOCX): https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797934291721-ea917018-a63c-457c-9364-2417bd0d3862.docx
 
 ## Sections
 - Introduction and professional positioning
