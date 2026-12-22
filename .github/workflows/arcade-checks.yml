@@ -36,7 +36,7 @@ jobs:
 
           for html_path in files:
               source = html_path.read_text(encoding="utf-8")
-              scripts = re.findall(r"<script(?:\\s[^>]*)?>(.*?)</script>", source, re.S | re.I)
+              scripts = re.findall(r"<script[^>]*>(.*?)</script>", source, re.S | re.I)
               if not scripts:
                   raise SystemExit(f"No inline JavaScript found in {html_path}")
               for number, script in enumerate(scripts, start=1):
