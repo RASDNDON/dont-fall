@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101a2b"><title>Clarity Analytics — Excel to Insight</title>
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#f4f6fa;font-family:system-ui,sans-serif}
+#status{height:100%;display:grid;place-items:center;color:#53627a;font-size:14px;text-align:center;padding:24px}
+#status strong{display:block;color:#162236;font-size:20px;margin-bottom:9px}
+</style></head><body>
+<div id="status"><div><strong>CLARITY ANALYTICS</strong>Loading your analytics workspace…</div></div>
+<script>
+(async()=>{
+  const status=document.getElementById("status");
+  try{
+    if(!("DecompressionStream" in window)) throw new Error("This browser does not support the app loader. Please use an updated Chrome, Edge, Firefox or Safari browser.");
+    const paths=["bundle/part-01.txt","bundle/part-02.txt","bundle/part-03.txt","bundle/part-04.txt"];
+    const responses=await Promise.all(paths.map(path=>fetch(path,{cache:"no-cache"})));
+    for(let i=0;i<responses.length;i++) if(!responses[i].ok) throw new Error("Could not load application asset "+paths[i]);
+    const encoded=(await Promise.all(responses.map(r=>r.text()))).join("").trim();
+    const binary=atob(encoded);
+    const bytes=new Uint8Array(binary.length);
+    for(let i=0;i<binary.length;i++) bytes[i]=binary.charCodeAt(i);
+    const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+    const appHtml=await new Response(stream).text();
+    if(!appHtml.includes("CLARITY ANALYTICS")) throw new Error("Application bundle verification failed.");
+    document.open();document.write(appHtml);document.close();
+  }catch(error){
+    status.innerHTML="<div><strong>CLARITY ANALYTICS</strong>"+String(error.message)+"<p>Reload the page after checking your connection.</p></div>";
+  }
+})();
+</script></body></html>
