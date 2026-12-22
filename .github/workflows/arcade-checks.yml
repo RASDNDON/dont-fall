@@ -1,0 +1,48 @@
+name: Arcade game checks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "games/**/*.html"
+      - "games/README.md"
+  pull_request:
+    paths:
+      - "games/**/*.html"
+      - "games/README.md"
+
+jobs:
+  javascript-syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check inline game scripts
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          import subprocess
+          import tempfile
+
+          files = sorted(Path("games").glob("**/index.html"))
+          if not files:
+              raise SystemExit("No game HTML files found.")
+
+          for html_path in files:
+              source = html_path.read_text(encoding="utf-8")
+              scripts = re.findall(r"<script(?:\\s[^>]*)?>(.*?)</script>", source, re.S | re.I)
+              if not scripts:
+                  raise SystemExit(f"No inline JavaScript found in {html_path}")
+              for number, script in enumerate(scripts, start=1):
+                  with tempfile.NamedTemporaryFile(mode="w", suffix=".js", encoding="utf-8") as tmp:
+                      tmp.write(script)
+                      tmp.flush()
+                      subprocess.run(["node", "--check", tmp.name], check=True)
+              print(f"Syntax OK: {html_path}")
+          PY
