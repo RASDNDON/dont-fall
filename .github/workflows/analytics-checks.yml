@@ -1,0 +1,73 @@
+name: Clarity Analytics checks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "analytics/**"
+      - ".github/workflows/analytics-checks.yml"
+  workflow_dispatch:
+
+jobs:
+  bundle-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Reconstruct and validate dashboard bundle
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import base64
+          import gzip
+          import re
+
+          bundle_dir = Path("analytics/bundle")
+          parts = [bundle_dir / f"part-{i:02d}.txt" for i in range(1, 5)]
+          encoded = "".join(path.read_text(encoding="utf-8").strip() for path in parts)
+          compressed = base64.b64decode(encoded, validate=True)
+          html = gzip.decompress(compressed).decode("utf-8")
+
+          required = [
+              "CLARITY ANALYTICS",
+              "XLSX",
+              "Chart",
+              "Clarity Label Fill Method",
+              "Clarity Label Fill Source",
+          ]
+          missing = [token for token in required if token not in html]
+          if missing:
+              raise SystemExit(f"Dashboard bundle is missing expected features: {missing}")
+
+          Path("/tmp/clarity-app.html").write_text(html, encoding="utf-8")
+          scripts = re.findall(r"<script[^>]*>(.*?)</script>", html, re.S | re.I)
+          inline_scripts = [script for script in scripts if script.strip()]
+          if not inline_scripts:
+              raise SystemExit("No inline application JavaScript found.")
+          for i, script in enumerate(inline_scripts, start=1):
+              Path(f"/tmp/clarity-app-{i}.js").write_text(script, encoding="utf-8")
+
+          wrapper = Path("analytics/index.html").read_text(encoding="utf-8")
+          wrapper_scripts = re.findall(r"<script[^>]*>(.*?)</script>", wrapper, re.S | re.I)
+          for i, script in enumerate(wrapper_scripts, start=1):
+              if script.strip():
+                  Path(f"/tmp/clarity-loader-{i}.js").write_text(script, encoding="utf-8")
+
+          print(f"Compressed bundle: {len(compressed):,} bytes")
+          print(f"Decompressed dashboard: {len(html):,} characters")
+          print(f"Inline app scripts: {len(inline_scripts)}")
+          print("Required dashboard features found.")
+          PY
+      - name: Check application and loader JavaScript syntax
+        shell: bash
+        run: |
+          for file in /tmp/clarity-app-*.js /tmp/clarity-loader-*.js; do
+            [ -f "$file" ] || continue
+            node --check "$file"
+            echo "Syntax OK: $file"
+          done
