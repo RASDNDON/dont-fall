@@ -26,3 +26,10 @@ The site is published from the `portfolio/` directory of the `RASDNDON/dont-fall
 ## Certificates
 - Data Science course certificate — Scholiverse Educare Private Limited (Grade B), issued 13 March 2025: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797935749435-f462f2d3-f29b-4cbb-96ad-84552097c5cc.pdf
 - Data Science with AI — Internshala Trainings, 8-week online training (80% final assessment), certified 13 March 2025: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797935754674-3ce0bd49-21e2-41dd-8649-6d97f4a239d0.pdf
+
+## Arcade Lab
+- Hub: https://rasdndon.github.io/dont-fall/games/
+- Stackline: https://rasdndon.github.io/dont-fall/games/stackline/
+- Traffic Panic: https://rasdndon.github.io/dont-fall/games/traffic-panic/
+- Memory Grid: https://rasdndon.github.io/dont-fall/games/memory-grid/
+- Source: `games/` in the repository.
