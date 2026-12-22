@@ -5,7 +5,7 @@ A responsive personal portfolio for Abhay Gupta, Junior Technical Writer.
 ## Live pages
 - Portfolio: https://rasdndon.github.io/dont-fall/portfolio/
 - Selected case studies: https://rasdndon.github.io/dont-fall/portfolio/case-studies.html
-- PDF résumé: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797941749215-1d1a8e8f-297e-45b2-b212-b324b1ded9b8.pdf
+- PDF résumé: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797942591798-b62b4627-f89b-4b2e-8444-45f99e509267.pdf
 - Editable résumé (DOCX): https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797941753137-cbb7d179-a53d-4956-bbf5-e67b2f6548e8.docx
 
 ## Sections
@@ -24,8 +24,8 @@ The site uses career details previously shared by Abhay. It does not publish the
 The site is published from the `portfolio/` directory of the `RASDNDON/dont-fall` repository using GitHub Pages.
 
 ## Certificates
-- Data Science course certificate — Scholiverse Educare Private Limited (Grade B), issued 13 March 2025: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797941749215-1d1a8e8f-297e-45b2-b212-b324b1ded9b8.pdf
-- Data Science with AI — Internshala Trainings, 8-week online training (80% final assessment), certified 13 March 2025: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797941749215-1d1a8e8f-297e-45b2-b212-b324b1ded9b8.pdf
+- Data Science course certificate — Scholiverse Educare Private Limited (Grade B), issued 13 March 2025: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797942591798-b62b4627-f89b-4b2e-8444-45f99e509267.pdf
+- Data Science with AI — Internshala Trainings, 8-week online training (80% final assessment), certified 13 March 2025: https://videocdn.pollo.ai/web-cdn/pollo/production/cmwjp1vmn2jh0gzta42pu7q8m/mcp-file/1797942591798-b62b4627-f89b-4b2e-8444-45f99e509267.pdf
 
 ## Arcade Lab
 - Hub: https://rasdndon.github.io/dont-fall/games/
