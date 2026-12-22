@@ -29,6 +29,8 @@ A sequence-recall puzzle. Watch the grid light up, then repeat the pattern. Each
 Each game includes touch-friendly controls and desktop keyboard or pointer interactions. Open a game's start screen for its controls.
 
 ## Quality checks
+
+The top-level Arcade Lab index is a static HTML page; the three individual game pages contain the JavaScript checked by CI.
 A GitHub Actions workflow checks JavaScript syntax in each game's inline script when files under this folder change.
 
 ## Development note
